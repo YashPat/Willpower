@@ -74,7 +74,7 @@ BrowserMonitor polls active browser URLs (via AppleScript). When visits to a URL
 
 - See `CHANGELOG.md` for current TODOs
 - See `XPC_TODO.md` for planned XPC migration
-- See `CLAUDE.md` for codebase guidance
+- See `AGENTS.md` for codebase guidance
 
 ### Build Commands
 
